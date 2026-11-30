@@ -1,6 +1,24 @@
 # -*- coding: utf-8 -*-
 from odoo import models, fields, api
 
+# Fix Odoo core limitation where Selection.convert_to_export returns the raw key
+# instead of translated label when self.selection is a callable/lambda (e.g. related Selection fields)
+if not getattr(fields.Selection, '_convert_to_export_patched', False):
+    _orig_selection_convert_to_export = fields.Selection.convert_to_export
+
+    def _patched_selection_convert_to_export(self, value, record):
+        if not value:
+            return ''
+        if record.env.context.get('import_compat'):
+            return value
+        for item in self._description_selection(record.env):
+            if item[0] == value:
+                return item[1]
+        return value
+
+    fields.Selection.convert_to_export = _patched_selection_convert_to_export
+    fields.Selection._convert_to_export_patched = True
+
 class ProductTemplate(models.Model):
     _inherit = 'product.template'
 

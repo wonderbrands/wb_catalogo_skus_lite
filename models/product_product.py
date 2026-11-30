@@ -86,6 +86,7 @@ class ProductProduct(models.Model):
 
     is_internal_consu = fields.Boolean(
         related='product_tmpl_id.is_internal_consu',
+        string="Es Consumible Interno",
         readonly=False,
     )
 

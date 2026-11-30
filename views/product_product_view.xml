@@ -196,6 +196,8 @@
                        decoration-success="data_entity_type == 'storable'"
                        decoration-info="data_entity_type == 'salable_yuju'"
                        decoration-warning="data_entity_type == 'internal_consu'"/>
+                <field name="sku_classification"
+                       optional="show"/>
                 <field name="product_structure"
                        optional="hide"
                        string="Estructura"

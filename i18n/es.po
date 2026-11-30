@@ -1,0 +1,174 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* wb_catalogo_skus_lite
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-19 18:00+0000\n"
+"PO-Revision-Date: 2026-11-19 18:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_template__sku_classification
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__sku_classification
+msgid "Clasificación del SKU"
+msgstr "Clasificación del SKU"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,help:wb_catalogo_skus_lite.field_product_template__sku_classification
+#: model:ir.model.fields,help:wb_catalogo_skus_lite.field_product_product__sku_classification
+msgid "Define el tipo de clasificación logística o comercial para este SKU."
+msgstr "Define el tipo de clasificación logística o comercial para este SKU."
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_template__sku_classification__combo
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__sku_classification__combo
+msgid "Combos"
+msgstr "Combos"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_template__sku_classification__multi_box_combo
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__sku_classification__multi_box_combo
+msgid "Combos de multi caja"
+msgstr "Combos de multi caja"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_template__sku_classification__multi_box_component
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__sku_classification__multi_box_component
+msgid "Componente de multicaja"
+msgstr "Componente de multicaja"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_template__sku_classification__mirror
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__sku_classification__mirror
+msgid "Espejo"
+msgstr "Espejo"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_template__sku_classification__multi_box_mirror
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__sku_classification__multi_box_mirror
+msgid "Espejo de multi caja"
+msgstr "Espejo de multi caja"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_template__sku_classification__multi_box
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__sku_classification__multi_box
+msgid "Multicaja"
+msgstr "Multicaja"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_template__sku_classification__services_consumables
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__sku_classification__services_consumables
+msgid "Servicios y consumibles"
+msgstr "Servicios y consumibles"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_template__sku_classification__simple
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__sku_classification__simple
+msgid "Simple"
+msgstr "Simple"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_template__data_entity_type
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__data_entity_type
+msgid "Rol del Producto"
+msgstr "Rol del Producto"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_template__data_entity_type__salable_yuju
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__data_entity_type__salable_yuju
+msgid "Vendible"
+msgstr "Vendible"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_template__data_entity_type__storable
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__data_entity_type__storable
+msgid "Almacenable Base"
+msgstr "Almacenable Base"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_template__data_entity_type__internal_consu
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__data_entity_type__internal_consu
+msgid "Consumible Interno"
+msgstr "Consumible Interno"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__product_structure
+msgid "Estructura de Producto"
+msgstr "Estructura de Producto"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__product_structure__simple
+msgid "Simple"
+msgstr "Simple"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__product_structure__combo
+msgid "Combo"
+msgstr "Combo"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields.selection,name:wb_catalogo_skus_lite.selection__product_product__product_structure__multibox
+msgid "Multicaja"
+msgstr "Multicaja"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_template__measure_type_id
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__measure_type_id
+#: model:ir.actions.act_window,name:wb_catalogo_skus_lite.action_product_measure_type
+#: model:ir.ui.menu,name:wb_catalogo_skus_lite.menu_product_measure_type
+msgid "Tipo de medida"
+msgstr "Tipo de medida"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_template__is_internal_consu
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__is_internal_consu
+msgid "Es Consumible Interno"
+msgstr "Es Consumible Interno"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__data_product_id
+msgid "Data Product ID"
+msgstr "Data Product ID"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__storable_base_id
+msgid "Base Almacenable Vinculada"
+msgstr "Base Almacenable Vinculada"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__salable_variant_ids
+msgid "Vendibles Asociados"
+msgstr "Vendibles Asociados"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_template__packing_length
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__packing_length
+msgid "Largo empaque"
+msgstr "Largo empaque"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_template__packing_height
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__packing_height
+msgid "Alto empaque"
+msgstr "Alto empaque"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_template__packing_width
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__packing_width
+msgid "Ancho empaque"
+msgstr "Ancho empaque"
+
+#. module: wb_catalogo_skus_lite
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_template__packing_weight
+#: model:ir.model.fields,field_description:wb_catalogo_skus_lite.field_product_product__packing_weight
+msgid "Peso empaque"
+msgstr "Peso empaque"
