@@ -114,8 +114,6 @@ class ProductProduct(models.Model):
         string="Clasificación del SKU",
         readonly=False
     )
-    status = fields.Many2one(related='product_tmpl_id.status', string='Estatus', readonly=False)
-    substatus = fields.Many2one(related='product_tmpl_id.substatus', string='Subestatus', readonly=False)
     packing_length = fields.Float(related='product_tmpl_id.packing_length', string='Largo empaque', readonly=False)
     packing_height = fields.Float(related='product_tmpl_id.packing_height', string='Alto empaque', readonly=False)
     packing_width = fields.Float(related='product_tmpl_id.packing_width', string='Ancho empaque', readonly=False)

@@ -14,7 +14,7 @@
     """,
     'author': "Sergio Guerrero",
     'category': 'Inventory',
-    'version': '18.0.2.2',
+    'version': '18.0.2.3',
     'depends': ['base', 'product', 'stock', 'mrp', 'WB_data_product'],
     'application': True,
     'sequence': 10,
